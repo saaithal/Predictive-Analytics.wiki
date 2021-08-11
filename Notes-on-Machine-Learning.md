@@ -7,10 +7,10 @@ I tried to sort it alphabetically for easier referencing.
 
 **Dimensionality reduction**: A task where the goal is to simplify the data without losing too much information. <br><br>
 
-**Feature Engineering**: The process of coming up with a good set of features to train on.
-• Feature selection: selecting the most useful features to train on among existing features.
-• Feature extraction: combining existing features to produce a more useful one.
-• Creating new features by gathering new data.
+**Feature Engineering**: The process of coming up with a good set of features to train on.<br>
+• _Feature selection_: selecting the most useful features to train on among existing features.<br>
+• _Feature extraction_: combining existing features to produce a more useful one.<br>
+• Creating new features by gathering new data.<br><br>
 
 **feature extraction**: One way to do dimensionality reduction is to merge several correlated features into one. For example, a car’s mileage may be very correlated with its age, so the dimensionality reduction algorithm will merge them into one feature that represents the car’s wear and tear. This is called _feature extraction_ <br><br>
 
