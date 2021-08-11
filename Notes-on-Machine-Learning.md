@@ -18,6 +18,8 @@ I tried to sort it alphabetically for easier referencing.
 
 **t-distributed stochastic neighbor embedding (t-SNE)**: A statistical method for visualizing high-dimensional data by giving each datapoint a location in a two or three-dimensional map.<br><br>
 
+## Tips
+* The dataset must be a representative of the real world data. Only then would the predictions make sense.<br><br>
 
 ## References
 * Hands-On Machine Learning with Scikit-Learn & TensorFlow by Aurélien Géron
