@@ -5,7 +5,9 @@ I tried to sort it alphabetically for easier referencing.
 
 **Data mining**: Applying ML techniques to dig into large amounts of data can help discover patterns that were not immediately apparent. <br><br>
 
-**Dimensionality reduction**: A task where the goal is to simplify the data without losing too much information. One way to do this is to merge several correlated features into one. <br><br>
+**Dimensionality reduction**: A task where the goal is to simplify the data without losing too much information. <br><br>
+
+**feature extraction**: One way to do dimensionality reduction is to merge several correlated features into one. For example, a car’s mileage may be very correlated with its age, so the dimensionality reduction algorithm will merge them into one feature that represents the car’s wear and tear. This is called _feature extraction_ <br><br>
 
 **Machine Learning**: The science (and art) of programming computers so they can learn from data.<br><br>
 
