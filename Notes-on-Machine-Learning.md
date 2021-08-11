@@ -2,7 +2,7 @@ This page contains definitions and tips in the materials I referred to that I th
 
 
 ## Definitions
-**Machine Learning**: The science (and art) of programming computers so they can learn from data.<br>
+**Machine Learning**: The science (and art) of programming computers so they can learn from data.<br><br>
 **Data mining**: Applying ML techniques to dig into large amounts of data can help discover patterns that were not immediately apparent. <br>
 
 
