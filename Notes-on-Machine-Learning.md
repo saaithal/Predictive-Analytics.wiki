@@ -11,6 +11,8 @@ I tried to sort it alphabetically for easier referencing.
 
 **Machine Learning**: The science (and art) of programming computers so they can learn from data.<br><br>
 
+**learning rate:** How fast should learning systems adapt to changing data.<br><br>
+
 **t-distributed stochastic neighbor embedding (t-SNE)**: A statistical method for visualizing high-dimensional data by giving each datapoint a location in a two or three-dimensional map.<br><br>
 
 
