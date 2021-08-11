@@ -1,6 +1,4 @@
-
-## Introduction
-This Wiki contains definitions and tips in the materials I referred to that I thought were interesting.
+This page contains definitions and tips in the materials I referred to that I thought were interesting.
 
 
 ## Definitions
