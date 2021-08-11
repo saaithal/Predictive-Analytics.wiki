@@ -7,6 +7,11 @@ I tried to sort it alphabetically for easier referencing.
 
 **Dimensionality reduction**: A task where the goal is to simplify the data without losing too much information. <br><br>
 
+**Feature Engineering**: The process of coming up with a good set of features to train on.
+• Feature selection: selecting the most useful features to train on among existing features.
+• Feature extraction: combining existing features to produce a more useful one.
+• Creating new features by gathering new data.
+
 **feature extraction**: One way to do dimensionality reduction is to merge several correlated features into one. For example, a car’s mileage may be very correlated with its age, so the dimensionality reduction algorithm will merge them into one feature that represents the car’s wear and tear. This is called _feature extraction_ <br><br>
 
 
@@ -19,7 +24,14 @@ I tried to sort it alphabetically for easier referencing.
 **t-distributed stochastic neighbor embedding (t-SNE)**: A statistical method for visualizing high-dimensional data by giving each datapoint a location in a two or three-dimensional map.<br><br>
 
 ## Tips
+* The training dataset must have thousands of examples to train a model<br><br>
 * The training data must be a representative of the real world data. Only then would the predictions make sense.<br><br>
+* The data must be free of errors, noise and outliers. One must decide whether to ignore the attribute, instance, or fill-in missing values, or train one model with the feature and one model without it.<br><br>
+* Irrelavant features must be removed from the training data.<br><br>
+* <br><br>
+<br><br>
+
+
 
 ## References
 * Hands-On Machine Learning with Scikit-Learn & TensorFlow by Aurélien Géron
