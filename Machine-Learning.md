@@ -15,20 +15,29 @@ I tried to sort it alphabetically for easier referencing.
 **feature extraction**: One way to do dimensionality reduction is to merge several correlated features into one. For example, a car’s mileage may be very correlated with its age, so the dimensionality reduction algorithm will merge them into one feature that represents the car’s wear and tear. This is called _feature extraction_ <br><br>
 
 
+
 **Learning rate:** How fast should learning systems adapt to changing data.<br><br>
 
 **Machine Learning**: The science (and art) of programming computers so they can learn from data.<br><br>
 
 **Overfitting**: Overfitting means that the model performs well on the training data, but it does not generalize well.<br><br>
 
+**regularization:** Constraining a model to make it simpler and reduce the risk of overfitting is called regularization.
+
+**hyperparameter:** hyperparameter is a parameter of a learning algorithm (not of the
+model)
+
 **t-distributed stochastic neighbor embedding (t-SNE)**: A statistical method for visualizing high-dimensional data by giving each datapoint a location in a two or three-dimensional map.<br><br>
+
+
+**Underfitting**Underfitting occurs when your model is too simple to learn the underlying structure of the data.
 
 ## Tips
 * The training dataset must have thousands of examples to train a model<br><br>
 * The training data must be a representative of the real world data. Only then would the predictions make sense.<br><br>
 * The data must be free of errors, noise and outliers. One must decide whether to ignore the attribute, instance, or fill-in missing values, or train one model with the feature and one model without it.<br><br>
 * Irrelavant features must be removed from the training data via feature engineering.<br><br>
-* <br><br>
+* The risk of overfitting has to be reduced via regularization<br><br>
 <br><br>
 
 
