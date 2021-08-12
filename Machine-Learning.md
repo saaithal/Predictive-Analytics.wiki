@@ -30,7 +30,12 @@ model)
 **t-distributed stochastic neighbor embedding (t-SNE)**: A statistical method for visualizing high-dimensional data by giving each datapoint a location in a two or three-dimensional map.<br><br>
 
 
-**Underfitting**Underfitting occurs when your model is too simple to learn the underlying structure of the data.
+**Underfitting**: Underfitting occurs when your model is too simple to learn the underlying structure of the data. The predictions are bound to be inacurate, even on training examples. <br>
+The main options to fix this problem are:<br>
+• Selecting a more powerful model, with more parameters
+• Feeding better features to the learning algorithm (feature engineering)
+• Reducing the constraints on the model (e.g., reducing the regularization hyperparameter)
+
 
 ## Tips
 * The training dataset must have thousands of examples to train a model<br><br>
