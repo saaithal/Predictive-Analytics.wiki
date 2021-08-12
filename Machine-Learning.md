@@ -32,9 +32,9 @@ model)
 
 **Underfitting**: Underfitting occurs when your model is too simple to learn the underlying structure of the data. The predictions are bound to be inacurate, even on training examples. <br>
 The main options to fix this problem are:<br>
-* Selecting a more powerful model, with more parameters
-* Feeding better features to the learning algorithm (feature engineering)
-* Reducing the constraints on the model (e.g., reducing the regularization hyperparameter)
+• Selecting a more powerful model, with more parameters<br>
+• Feeding better features to the learning algorithm (feature engineering)<br>
+• Reducing the constraints on the model (e.g., reducing the regularization hyperparameter)<br><br>
 
 
 ## Tips
@@ -42,8 +42,8 @@ The main options to fix this problem are:<br>
 * The training data must be a representative of the real world data. Only then would the predictions make sense.<br><br>
 * The data must be free of errors, noise and outliers. One must decide whether to ignore the attribute, instance, or fill-in missing values, or train one model with the feature and one model without it.<br><br>
 * Irrelavant features must be removed from the training data via feature engineering.<br><br>
-* The risk of overfitting has to be reduced via regularization<br><br>
-<br><br>
+* The risk of overfitting has to be reduced via regularization and the risk of underfitting has to be handled by choosing better models or hyperparameter tuning.<br><br>
+* The only way to know how well a model will generalize to new cases is to actually try it out on new cases. Train-test split will help assess the model performance on new datasets.<br><br>
 
 
 
