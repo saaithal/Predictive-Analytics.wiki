@@ -19,7 +19,7 @@ I tried to sort it alphabetically for easier referencing.
 
 **Machine Learning**: The science (and art) of programming computers so they can learn from data.<br><br>
 
-
+**Overfitting**: Overfitting means that the model performs well on the training data, but it does not generalize well.<br><br>
 
 **t-distributed stochastic neighbor embedding (t-SNE)**: A statistical method for visualizing high-dimensional data by giving each datapoint a location in a two or three-dimensional map.<br><br>
 
@@ -27,7 +27,7 @@ I tried to sort it alphabetically for easier referencing.
 * The training dataset must have thousands of examples to train a model<br><br>
 * The training data must be a representative of the real world data. Only then would the predictions make sense.<br><br>
 * The data must be free of errors, noise and outliers. One must decide whether to ignore the attribute, instance, or fill-in missing values, or train one model with the feature and one model without it.<br><br>
-* Irrelavant features must be removed from the training data.<br><br>
+* Irrelavant features must be removed from the training data via feature engineering.<br><br>
 * <br><br>
 <br><br>
 
