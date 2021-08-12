@@ -43,7 +43,7 @@ The main options to fix this problem are:<br>
 * The data must be free of errors, noise and outliers. One must decide whether to ignore the attribute, instance, or fill-in missing values, or train one model with the feature and one model without it.<br><br>
 * Irrelavant features must be removed from the training data via feature engineering.<br><br>
 * The risk of overfitting has to be reduced via regularization and the risk of underfitting has to be handled by choosing better models or hyperparameter tuning.<br><br>
-* The only way to know how well a model will generalize to new cases is to actually try it out on new cases. Train-test split will help assess the model performance on new datasets.<br><br>
+* The only way to know how well a model will generalize to new cases is to actually try it out on new cases. Train-test split and cross validation will help assess the model performance on new datasets.<br><br>
 
 
 
